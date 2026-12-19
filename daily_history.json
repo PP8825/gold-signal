@@ -3386,5 +3386,19 @@
     "signal": "\u0e16\u0e37\u0e2d",
     "buys_today": 0,
     "sells_today": 0
+  },
+  {
+    "date": "2026-12-19",
+    "price": 59427.2,
+    "cash": 0.0,
+    "gold_units": 6.858916,
+    "gold_value": 407606.18,
+    "port_value": 407606.18,
+    "pnl": -92393.82,
+    "pnl_pct": -18.48,
+    "total_trades": 15,
+    "signal": "\u0e16\u0e37\u0e2d",
+    "buys_today": 0,
+    "sells_today": 0
   }
 ]
